@@ -1,0 +1,32 @@
+{
+  "name": "dietpi-browser",
+  "version": "1.0.0",
+  "description": "CLI browser for DietPi with JavaScript support",
+  "main": "src/browser.js",
+  "type": "module",
+  "bin": {
+    "dietpi-browser": "./src/browser.js"
+  },
+  "scripts": {
+    "start": "node src/browser.js",
+    "install-playwright": "npx playwright install chromium",
+    "build-deb": "bash scripts/build-deb.sh"
+  },
+  "keywords": ["browser", "cli", "dietpi", "terminal", "javascript"],
+  "author": "Abiye Enzo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/abiyeenzo/dietpi-browser"
+  },
+  "bugs": {
+    "url": "https://github.com/abiyeenzo/dietpi-browser/issues"
+  },
+  "homepage": "https://github.com/abiyeenzo/dietpi-browser#readme",
+  "dependencies": {
+    "playwright": "^1.42.0",
+    "chalk": "^5.3.0",
+    "commander": "^12.0.0",
+    "turndown": "^7.1.2"
+  }
+}

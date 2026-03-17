@@ -1,0 +1,23 @@
+# DietPi Browser Documentation
+
+## Quick Start
+
+```bash
+# Install
+sudo dpkg -i dietpi-browser_1.0.0_all.deb
+
+# Run
+dietpi-browser https://example.com
+```
+
+## Features
+
+- Full JavaScript support
+- Interactive navigation
+- Screenshot capability
+- Markdown rendering
+- Syntax highlighting
+
+## Author
+
+Abiye Enzo - [@abiyeenzo](https://github.com/abiyeenzo)
