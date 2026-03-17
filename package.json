@@ -13,7 +13,7 @@
     "build-deb": "bash scripts/build-deb.sh"
   },
   "keywords": ["browser", "cli", "dietpi", "terminal", "javascript"],
-  "author": "Abiye Enzo",
+  "author": "Abiye Gebresilassie Enzo Emmanuel",
   "license": "MIT",
   "repository": {
     "type": "git",

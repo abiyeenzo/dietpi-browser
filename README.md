@@ -8,7 +8,7 @@
 
 <div align="center">
 
-**Créé par [Abiye Enzo](https://github.com/abiyeenzo)**
+**Créé par [Abiye Gebresilassie Enzo Emmanuel](https://github.com/abiyeenzo)**
 
 [![GitHub](https://img.shields.io/badge/GitHub-@abiyeenzo-181717?logo=github)](https://github.com/abiyeenzo)
 [![Instagram](https://img.shields.io/badge/Instagram-@abiye_enzo-E4405F?logo=instagram)](https://instagram.com/abiye_enzo)
@@ -170,7 +170,7 @@ Ce projet est distribué sous la licence [MIT](LICENSE).
 
 ## 👤 Auteur
 
-**Abiye Enzo**
+**Abiye Gebresilassie Enzo Emmanuel**
 
 - GitHub: [@abiyeenzo](https://github.com/abiyeenzo)
 - Instagram: [@abiye_enzo](https://instagram.com/abiye_enzo)
@@ -193,7 +193,7 @@ Ouvrez une issue sur [GitHub Issues](https://github.com/abiyeenzo/dietpi-browser
 
 <div align="center">
 
-**Made with ❤️ by Abiye Enzo**
+**Made with ❤️ by Abiye Gebresilassie Enzo Emmanuel**
 
 [GitHub](https://github.com/abiyeenzo) • [Instagram](https://instagram.com/abiye_enzo)
 

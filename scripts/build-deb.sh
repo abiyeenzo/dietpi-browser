@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Build script for DietPi Browser .deb package
-# Author: Abiye Enzo
+# Author: Abiye Gebresilassie Enzo Emmanuel
 
 set -e
 
@@ -45,7 +45,7 @@ Section: utils
 Priority: optional
 Architecture: ${ARCH}
 Depends: nodejs (>=16.0.0), chromium
-Maintainer: Abiye Enzo <abiye.enzo@example.com>
+Maintainer: Abiye Gebresilassie Enzo Emmanuel <abiye.enzo@example.com>
 Description: CLI browser for DietPi with JavaScript support
  A full-featured command-line web browser that supports JavaScript,
  modern web rendering, and interactive navigation.
@@ -55,11 +55,11 @@ EOF
 cat > "${BUILD_DIR}/DEBIAN/copyright" << EOF
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: dietpi-browser
-Upstream-Contact: Abiye Enzo
+Upstream-Contact: Abiye Gebresilassie Enzo Emmanuel
 Source: https://github.com/abiyeenzo/dietpi-browser
 
 Files: *
-Copyright: 2026 Abiye Enzo
+Copyright: 2026 Abiye Gebresilassie Enzo Emmanuel
 License: MIT
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -91,7 +91,7 @@ ${PACKAGE_NAME} (${VERSION}) unstable; urgency=medium
   * Screenshot capability
   * Markdown rendering
 
- -- Abiye Enzo <abiye.enzo@example.com>  $(date -R)
+ -- Abiye Gebresilassie Enzo Emmanuel <abiye.enzo@example.com>  $(date -R)
 EOF
 
 # Set proper permissions
